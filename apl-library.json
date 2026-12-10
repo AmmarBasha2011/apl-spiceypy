@@ -3,7 +3,7 @@
  "package": "spiceypy",
  "version": "1.0.0",
  "title": "مكتبة spiceypy للغة APL",
- "description": "مكتبة spiceypy للغة APL. كلمات عربية للغة APL تلف حزمة spiceypy.",
+ "description": "حسابات ميكانيكا الأجرام عبر SPICE بأسماء عربية: المدارات والأزمنة.",
  "entry": "spiceypy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
